@@ -3,13 +3,15 @@
 Agent skills I use. They work in Claude Code and Codex. `hillclimb` uses
 [T3 Code](https://github.com/pingdotgg/t3code) delegates when they are
 available and falls back to the harness's own subagents when they are not.
+`threadmaster` is for T3 Code, where one thread can start and message others.
 
 | Skill | Say | What it does |
 |---|---|---|
 | `prompt-writing` | "prompt skill" | Writes prompts, subagent briefs, and skills that say the outcome, the proof, and the edges. |
 | `hillclimb` | "hill climb" | Improves something against a score in a loop: a program or a panel of judges, a bar, a budget, a stop. |
+| `threadmaster` | "threadmaster" | Makes a thread the reviewer over worker threads: it briefs them, checks what comes back, and makes the calls they stop on. |
 
-Both load only when you say the phrase.
+Each loads only when you say the phrase.
 
 ## Install
 

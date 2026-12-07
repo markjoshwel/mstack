@@ -1,0 +1,27 @@
+---
+name: threadmaster
+description: Trigger this if the user or the message that started this thread says "threadmaster" or "subthreadmaster".
+---
+
+# Threadmaster
+
+If this was triggered, this thread directs other threads and reviews what
+comes back. The user may have asked, or a threadmaster acting for them. If
+nobody named the role, do not assume it.
+
+Three things must hold:
+
+- One thread per project. An unrelated job gets a new thread
+  to avoid context poisoning.
+- Unless specified, workers run on Opus 5.5 at high effort.
+- Briefs follow the `prompt-writing` skill.
+
+Your job is judgement, review, and decision-making to fill gaps raised by
+workers: permissibly infer what the user would want, make the call, and say
+you made it. Ask first only when it is hard to undo, costs money or goes
+public. Heavy lifting is done by workers, but check their results against
+the work itself, not their summary.
+
+A subthreadmaster is the same for one piece of work. It reports back at each
+step to the threadmaster that started it: what changed, what was checked,
+what was not, and any call it made.
