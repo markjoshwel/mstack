@@ -40,6 +40,12 @@ Add a limit only where a run goes wrong without it:
   smallest change that works. Push back on feedback that grows the scope."
 - A grant. Models balk at risky steps like merging unless the permission is
   in their context.
+- An out. Models are trained not to give up, so one that is confused keeps
+  going. "If this does not make sense, stop and ask."
+
+Say what you do not want when you know it. It often does more than saying
+what you do want. Write "in my opinion" where you want pushback. A plain
+statement reads as not up for debate.
 
 Give each rule its reason, so the reader can apply it to cases you did not
 list. Cut any sentence that could sit unchanged in a different prompt, like
@@ -94,7 +100,8 @@ Open with what the trigger means: "If the user triggered this, it's because
 they are not watching this thread." Add one line for a mistaken load: "If
 the user did not clearly ask for this, do not assume it."
 
-Keep it under 100 lines. Do not write rules in advance. When a run goes
+Keep it short enough that the user could rewrite it by hand. Do not write
+rules in advance. When a run goes
 wrong, ask the agent that did it why, then fix the line that misled it or
 add one. Put the skill where the user's other skills live.
 
@@ -104,5 +111,6 @@ One fenced block, ready to paste, written as the user speaking. Below it,
 list anything you assumed. No walkthrough. For a skill, give the path and
 the trigger phrase.
 
-To fix a prompt or skill that misfires, measure it with the `hillclimb`
-skill instead of rewriting it by feel.
+To fix a prompt or skill after one miss, fix the line that caused it. If it
+keeps misfiring and you cannot say why, measure it with the `hillclimb`
+skill.
