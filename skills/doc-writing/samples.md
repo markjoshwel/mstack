@@ -105,6 +105,20 @@ or, alternatively pass in `-` to read from stdin
   - b) ahead-of-time, so parsing starts when code execution starts
 ```
 
+## headings (2024 and 2025)
+
+```text
+sidestepper     quickstart / installing a binary / build it yourself /
+                running it / historical changes / licence
+reixi           running reixi / using reixi / environment variables /
+                configuration file / developing for reixi / licence
+surplus docs    as a command line tool / as a python library /
+                workflow for python code / workflow for bumping dependencies /
+                i've made my changes. what now?
+sinsandvirtues  what is this? / cool, i wanna try it out / prerequisites /
+                using the script itself
+```
+
 ## docstrings (tomlantic, 2024)
 
 ```python

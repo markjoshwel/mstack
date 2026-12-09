@@ -28,6 +28,7 @@ A little play is fine. A push like the `via` README is his to make.
 ## First pass: what to say
 
 - Say less. Before a paragraph, ask what a reader would get wrong without it.
+  This is about what goes in, not about squeezing headings or sentences.
 
 - Check every claim against the code or the tool's own output. Docs an agent
   wrote drift from both.
@@ -80,8 +81,13 @@ bullets once they run past a line. A short list does not need it.
   description under the title is honest, often a downgrade: "a fast enough
   .gitignore-respecting large file finder".
 
-- **Headings are plain nouns:** installation, usage, licence. A question
-  heading is occasional, never the house style.
+- **Headings say what the section is about,** in a few ordinary words:
+  "installing a binary", "workflow for python code", "as a command line
+  tool". One word is for the sections every readme has (usage,
+  installation, licence). A bare label ("ci", "knowledge", "levels") makes
+  the reader open the section to find out what it is. "using it within ci"
+  does not. A question heading is fine when it is what the reader would ask
+  ("how does it know what raises?"). He prefers that to a terse label.
 
 - **Steps:** for a choice of ways, say the count, then the list ("there are
   three notable methods"). Commands in `text` fences with no `$`. CLI usage
@@ -113,7 +119,8 @@ He has said these were agents following his past too naively:
 The counts say the same of these:
 
 - "lol" (four uses, all about himself).
-- A question for every heading. 20 of his 24 READMEs have none.
+- A question for every heading. 20 of his 24 READMEs have none. Still, he
+  would take all questions over all terse labels.
 
 And do not plant typos.
 
