@@ -56,6 +56,10 @@ describe his own projects. For a work repo keep the bones and drop the play.
 For formal writing he uses capital I and full stops. Where the document or
 the project already has its own standard, that wins over anything below.
 
+The bullets below describe how he writes. They are not a list of edits to
+make. If a passage already reads plainly, leave it, and do not rebuild a
+section so that it fits a bullet.
+
 The file gets read raw as well as rendered. Leave a blank line between
 bullets once they run past a line. A short list does not need it.
 
@@ -89,9 +93,11 @@ bullets once they run past a line. A short list does not need it.
   does not. A question heading is fine when it is what the reader would ask
   ("how does it know what raises?"). He prefers that to a terse label.
 
-- **Steps:** for a choice of ways, say the count, then the list ("there are
-  three notable methods"). Commands in `text` fences with no `$`. CLI usage
-  includes the real `--help` output, pasted.
+- **Commands** go in `text` fences with no `$`. Where there is a real choice
+  of ways he sometimes says the count first ("there are three notable
+  methods"), and some of his READMEs paste the real `--help`. Neither is a
+  reason to drop worked examples or to turn three commands into a numbered
+  list.
 
 - **Reference material is dry.** No jokes in an API reference, a changelog or
   a warning about real damage.
@@ -126,7 +132,9 @@ And do not plant typos.
 
 ## Limits
 
-The second pass rewrites, renames and cuts. It does not add sections. One round, then
+The second pass rewrites, renames and cuts. It does not add sections. On a
+document that already exists, change what reads wrong and leave the rest. A
+pass that touched most of the lines went too far. One round, then
 ask of the draft: which sentence would he point at and say "i wouldn't write
 this"? Fix those and stop.
 
