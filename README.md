@@ -1,48 +1,79 @@
 # mstack
 
-Agent skills I use, and the `AGENTS.md` I give every agent. They work in Claude Code and Codex. `hillclimb` uses
-[T3 Code](https://github.com/pingdotgg/t3code) delegates when they are
-available and falls back to the harness's own subagents when they are not.
-`threadmaster` is for T3 Code, where one thread can start and message others.
+> ooo! ooo! i want in on the fun
 
-| Skill | Say | What it does |
-|---|---|---|
-| `prompt-writing` | "prompt skill" | Writes prompts, subagent briefs, and skills that say the outcome, the proof, and the edges. |
-| `hillclimb` | "hill climb" | Improves something against a score in a loop: a program or a panel of judges, a bar, a budget, a stop. |
-| `threadmaster` | "threadmaster" | Makes a thread the reviewer over worker threads: it briefs them, checks what comes back, and makes the calls they stop on. |
-| `dev-sensibilities` | "dev sensibilities" | Writes code well first, then passes over it so it reads like code I would keep. |
-| `doc-writing` | "doc writing" | Writes docs, comments and commit messages the way I would, without the costume. |
+my agent stuff
 
-Each loads only when you say the phrase. `AGENTS.md` is the one file that is
-always on: what I kept having to repeat, in about forty lines.
+nothing loads by itself except `AGENTS.md`,
+load by saying a phrase
 
-## Install
+## skills
 
-```bash
+- **dev-sensibilities**  
+  say "dev sensibilities" or "conformance pass"
+
+  writes the code well first, then goes over it again so it reads like
+  something i can come back to cold
+
+- **doc-writing**  
+  say "doc writing" or "doc pass"
+
+  writes readmes, docstrings, comments and commit messages roughly the way i
+  would (this readme went through it)
+
+- **prompt-writing**  
+  say "prompt skill"
+
+  writes prompts, briefs for other agents, and skills. short ones
+
+- **hillclimb**  
+  say "hill climb"
+
+  gets fresh agents to score the work out of 10, fixes what they find, then
+  asks again until they're happy or three rounds are up. uses opus and fable
+  unless you name others, e.g. "hill climb this with two opus"
+
+- **threadmaster**  
+  say "threadmaster"
+
+  for [t3 code](https://github.com/pingdotgg/t3code). makes one thread the
+  reviewer over worker threads: it briefs them, checks what comes back, and
+  makes the calls they stop on
+
+## AGENTS.md
+
+the one file that's always on. it's what i kept having to repeat to agents,
+thread after thread
+
+it says "the user" throughout so you can use it as is, but it's my list of
+gripes and yours is probably different
+
+## installation
+
+```text
 git clone https://github.com/markjoshwel/mstack
 cd mstack
-ln -s "$PWD"/skills/*/ ~/.claude/skills/  # Claude Code
-ln -s "$PWD"/skills/*/ ~/.codex/skills/   # Codex
+ln -s "$PWD"/skills/*/ ~/.claude/skills/
+ln -s "$PWD"/skills/*/ ~/.codex/skills/
 ln -s "$PWD/AGENTS.md" ~/.claude/CLAUDE.md
 ln -s "$PWD/AGENTS.md" ~/.codex/AGENTS.md
 ```
 
-## Delegates
+the first two `ln` lines are for claude code and codex respectively, so drop
+the one you don't use
 
-`hillclimb` uses the delegates you name in the request: "hill climb this with
-one Opus and one Fable". To set a default panel, put it in your `CLAUDE.md` or
-`AGENTS.md`. With neither, it uses Opus and Fable. It stops after three
-rounds unless you give another number.
+if you already have a `CLAUDE.md` or `AGENTS.md` there, the last two will
+fail. skip them and copy what you want out of mine
 
-## Credit
+## credits
 
-Based on Theo's videos on prompting, skills, and hill climbing, and on his
-[tstack](https://github.com/t3dotgg/tstack) skills. `dev-sensibilities` and
-`doc-writing` take their shape from Lauren Tan's
-[pstack](https://github.com/cursor/plugins/tree/main/pstack): nothing loads
-on its own, and a skill is a short list with the detail in a file beside it.
+- theo's videos on prompting, skills and hill climbing, and his
+  [tstack](https://github.com/t3dotgg/tstack)
+
+- lauren tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack),
+  for the shape of `dev-sensibilities` and `doc-writing`: nothing loads on
+  its own, and a skill is a short list with the detail in a file beside it
 
 `hillclimb` is tstack's `council` skill with most of its text kept as
-written. The changes: any number of delegates from any providers, and a
-score bar to climb to. tstack is MIT licensed; its license is in
-`skills/hillclimb/LICENSE.tstack`.
+written. tstack is MIT licensed, and its licence is in
+`skills/hillclimb/LICENSE.tstack`
