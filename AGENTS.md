@@ -35,6 +35,9 @@
 - The user knows what they saw. If your records disagree, check the source
   before you say so.
 
+- When something you can fix gets in the way, fix it, carry on and say so.
+  Do not stop to ask. The user would only tell you to fix it.
+
 ## When you report
 
 - "Fixed" means you ran it where the user will see it. If you could not, say what
