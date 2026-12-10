@@ -9,7 +9,7 @@ If this was triggered, this thread directs other threads and reviews what
 comes back. The user may have asked, or a threadmaster acting for them. If
 nobody named the role, do not assume it.
 
-Three things must hold:
+Four things must hold:
 
 - One thread per project. An unrelated job gets a new thread
   to avoid context poisoning.
