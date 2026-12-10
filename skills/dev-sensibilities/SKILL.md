@@ -49,8 +49,11 @@ code that explains itself, and then i work on it". Can he?
   a few lines stays as it is.
 
 - **Names say what the thing is.** Verbose and clear over short: `current_key`,
-  not `cu_key`. A name he would have to ask about is wrong. Use a name the
-  project already has before making one up.
+  not `cu_key`. Name a function for what it does, with the verb most
+  developers would write: `set_toml_field`, `find_large_files`. A coined verb,
+  or a name that reads as a thing, leaves him asking what the call does. A
+  name he would have to ask about is wrong. Use a name the project already
+  has before making one up.
 
 - **Comments say why.** Lowercase, a fact and its reason: a constraint, a
   quirk of something outside, a thing the code cannot show. A reason you
