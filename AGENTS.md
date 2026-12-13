@@ -40,8 +40,10 @@
 
 ## When you report
 
-- "Fixed" means you ran it where the user will see it. If you could not, say what
-  you did not check.
+- "Fixed" means you ran it where the user will see it and looked at the fault they
+  pointed at until it was gone. A change that ought to fix it often does not, and
+  then the user has to say it twice. If you could not look, say what you did not
+  check.
 
 - Show the thing, not a description of it: the diff, the rendered options,
   a link to click.
