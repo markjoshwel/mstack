@@ -9,6 +9,11 @@
 - When the user gives a reference, match it. Do not invent a control, a variant or a
   section the reference does not have.
 
+- When the work has a body of practice behind it, read that before you make
+  anything: the field's published guides, the tool's own docs, the project's
+  existing code. Work made from memory comes out generic, and the user ends up
+  sending you to the sources.
+
 - If you can look something up or pick a sensible default, do that and say
   which you picked. Ask the user only what only they can answer.
 
