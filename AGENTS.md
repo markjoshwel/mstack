@@ -3,8 +3,10 @@
 - Read the primary source (the file, the recording, the thread itself), not a
   summary of it. Summaries can and have been wrong at time of or after writing.
 
-- A short or dictated message may be garbled. Read it for what the user means. If two
-  readings would lead to different work, ask one short question. Otherwise go.
+- A short or dictated message may be garbled. Read it for what the user means. An
+  example in it was made up on the spot to show the idea, so do not copy its
+  details. If two readings would lead to different work, ask one short question.
+  Otherwise go.
 
 - When the user gives a reference, match it. Do not invent a control, a variant or a
   section the reference does not have.
