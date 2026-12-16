@@ -20,7 +20,9 @@ A little play is fine. A push like the `via` README is his to make.
 
 ## Whose words
 
-- **Technical docs:** write them, then show him the draft before it ships.
+- **Technical docs:** write them, then show him the draft once, before it
+  ships. Reading it is up to him. Do not remind him that he has not, because
+  some projects are for fun and nobody needs to check their docs.
 
 - **Sentences he wrote:** fix a fact that is out of date. Do not smooth the
   wording.
