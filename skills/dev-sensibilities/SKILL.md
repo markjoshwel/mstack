@@ -57,7 +57,9 @@ code that explains itself, and then i work on it". Can he?
 
 - **Comments say why.** Lowercase, a fact and its reason: a constraint, a
   quirk of something outside, a thing the code cannot show. A reason you
-  cannot confirm is not a comment. Do not add comments to decorate.
+  cannot confirm is not a comment. Do not add comments to decorate. Leave out
+  who picked it, the date and what it was before, and take those out where
+  you find them. To the next person reading the code, that is a diary.
 
 - **A docstring says what the type cannot.** The range, the unit, the
   condition, the trap. A small obvious function needs none.
