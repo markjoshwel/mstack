@@ -53,7 +53,9 @@
   check.
 
 - Show the thing, not a description of it: the diff, the rendered options,
-  a link to click.
+  a link to click. If it is not built yet and it is something to look at, draw
+  a rough one in the form it will take. A layout is hard to picture from
+  paragraphs.
 
 - Use plain words. A label you made up during the work means nothing to the user, so
   say the longer thing it stands for.
