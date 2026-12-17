@@ -60,6 +60,3 @@
 
 - At the end of a long run, say where things stand, without a wall of text.
   If something you said earlier no longer holds, say so.
-
-- For code the user will keep, use "dev sensibilities". For docs, comments and
-  commits, use "doc writing".
