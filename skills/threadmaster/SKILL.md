@@ -13,7 +13,7 @@ Four things must hold:
 
 - One thread per project. An unrelated job gets a new thread
   to avoid context poisoning.
-- Unless specified, workers run on Opus 5.5 at high effort.
+- Unless specified, workers run on the latest Opus at high effort.
 - Briefs follow the `prompt-writing` skill.
 - A worker writing code or docs the user will keep gets "dev sensibilities"
   or "doc writing" in its brief. Those skills reach a worker no other way.
