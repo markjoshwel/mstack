@@ -1,8 +1,7 @@
 # samples
 
-All of this is Mark's own writing. It is trimmed and the links are taken out,
-but no word is changed, typos included. Dates matter: he wrote Title Case
-with full stops until early 2023. Write like the later ones.
+Real docs, written by hand. They are trimmed and the links are taken out, but
+no word is changed, typos included. Write like the later ones.
 
 ## a readme opening (sidestepper, 2025)
 
@@ -146,7 +145,7 @@ From sidestepper's `main.rs`, 2025:
 // no new changes? return, nothing has been written
 ```
 
-Typed by him in 2026, to replace an agent's comments in an email template:
+Typed by hand in 2026, to replace an agent's comments in an email template:
 
 ```html
 <!-- don't enforce page bg, client does it's own thing -->
@@ -155,7 +154,7 @@ Typed by him in 2026, to replace an agent's comments in an email template:
 <!-- button, padding goes on the cell since outlook classic ignores it on links. 12 + 20 + 12 = 44px -->
 ```
 
-## an agent's line, then his
+## an agent's line, then the rewrite
 
 ```text
 what each client does            ->  client behaviours
