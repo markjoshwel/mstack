@@ -1,8 +1,8 @@
 # samples
 
-Mark's own code, written by hand, trimmed but not reworded. Read it for how
-it is laid out. Do not copy it line for line: the docstring layout here is
-older than the meadow format, and he would write some of it better now.
+Code written by hand, trimmed but not reworded. Read it for how it is laid
+out. Do not copy it line for line: some of it is old, and the docstring layout
+is from before the meadow format.
 
 ## a body in paragraphs (tomlantic, 2024)
 

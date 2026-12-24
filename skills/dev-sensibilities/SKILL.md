@@ -5,8 +5,7 @@ description: Trigger this if the user says "dev sensibilities" or "conformance p
 
 # Dev Sensibilities
 
-Code an agent wrote is a draft until it reads like something Mark can come
-back to cold.
+Code an agent wrote is a draft until someone can come back to it cold.
 
 If nobody asked for this, do not apply it.
 
@@ -20,18 +19,15 @@ only these while you do:
 
 - **Does it need to exist.** Before improving a module, setting, option or
   test, ask if it would be missed. If not, say so and propose removing it.
-  Propose, do not delete: he may keep it once it is explained.
+  Propose, do not delete: it may be there for a reason.
 
-- **Small, and still good.** "smallest and cleanest/most readable it can be x
-  as correct as it can be". An edge case may be refused. Reach for a library
-  before handling cases by hand, and look up what people use today, because
-  your training data may be old.
+- **Small, and still good.** As small and readable as it can be while still
+  correct. An edge case may be refused. Reach for a library before handling
+  cases by hand, and look up what people use today, because your training data
+  may be old.
 
-- **Build what was asked.** Something more you think he needs is one line in
-  your report, not code.
-
-- **Nothing assumed.** A guess stays labelled as a guess. Never write that he
-  decided or agreed to something unless he said it.
+- **Build what was asked.** Something more you think is needed is one line
+  in your report, not code.
 
 - **Checkable.** Typed, with one command that passes or fails. A rule you are
   about to write down a second time should become a check.
@@ -39,10 +35,10 @@ only these while you do:
 ## Second pass: make it read
 
 Same code, same behaviour. This pass is about how it looks, because code can
-be correct and still be something he does not want to read.
+be correct and still be hard to read.
 
-The test is his: "if i ever come back and forget, i just read the source
-code that explains itself, and then i work on it". Can he?
+The test: someone who has forgotten all of it opens the source, the code
+explains itself, and they can get to work.
 
 - **Bodies in paragraphs.** One step per group of lines, a blank line
   between. `try`, `except` and the final `return` stand apart. A function of
@@ -51,9 +47,8 @@ code that explains itself, and then i work on it". Can he?
 - **Names say what the thing is.** Verbose and clear over short: `current_key`,
   not `cu_key`. Name a function for what it does, with the verb most
   developers would write: `set_toml_field`, `find_large_files`. A coined verb,
-  or a name that reads as a thing, leaves him asking what the call does. A
-  name he would have to ask about is wrong. Use a name the project already
-  has before making one up.
+  or a name that reads as a thing, leaves the reader asking what the call
+  does. Use a name the project already has before making one up.
 
 - **Comments say why.** Lowercase, a fact and its reason: a constraint, a
   quirk of something outside, a thing the code cannot show. A reason you
@@ -80,7 +75,7 @@ code that explains itself, and then i work on it". Can he?
   `initialise`), unless the context has its own standard: an API, a file
   name everyone expects, the project's existing names.
 
-Read [samples.md](samples.md), his own code, for how this looks. For Python,
+Read [samples.md](samples.md) for how this looks. For Python,
 read [python.md](python.md) too.
 
 ## Limits
@@ -99,7 +94,7 @@ stops applying. If one makes this code worse, leave the code and say which.
 
 ## Report
 
-Short. Show a snippet of the code after the pass, since he judges by reading
-it. Then: what you cut or propose cutting, anything you left against a rule
+Short. Show a snippet of the code after the pass, so it can be judged by
+reading it. Then: what you cut or propose cutting, anything you left against a rule
 and why, and what you did not check. List any bug you found. Finding one is
 not leave to fix it.

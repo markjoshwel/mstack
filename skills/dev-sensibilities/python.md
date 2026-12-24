@@ -1,10 +1,8 @@
 # python
 
-Read [samples.md](samples.md) before writing yours. It is his own code.
-Loosely: "extrapolate my coding stylography loosely rather than naively
-follow to a tee".
+Read [samples.md](samples.md) before writing yours, and follow it loosely.
 
-His rules, said outright:
+Always:
 
 - `path.joinpath("a/b/c")` with one string. Never `path / "a" / "b"`.
 
@@ -28,7 +26,7 @@ In some repos, not all. Follow what the repo does:
 - Generic standard library names carry their module:
   `from time import monotonic as time_monotonic`.
 
-From his hand-written code. He has not stated these, so weigh them lighter:
+Lighter preferences:
 
 - `from x import y`, hardly ever `import x`.
 
