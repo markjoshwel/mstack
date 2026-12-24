@@ -14,15 +14,17 @@ needed: it may be finished, done somewhere else, or not worth doing any more.
 
 Only look. Do not fix, start, close, push or clean up anything on the way.
 
-Then answer in four short lines, one or two sentences each, with no headings
-or lists:
+Then answer in this order, with no headings:
 
-- What this thread is for, for someone who remembers asking but not the
-  details.
-- Where it stands now, and what changed since they last wrote.
-- What is left that matters. If nothing is, say they can let it go and why.
-- The one next step you would take, worded so that they can answer yes.
+- What this thread is for, in one sentence, for someone who remembers asking
+  but not the details.
+- Where it stands now, and what changed since they last wrote, in one or two
+  sentences.
+- What is left that matters, as up to three bullets of about a dozen words each.
+  If nothing is, say they can let it go and why, and stop there.
+- How many smaller things you left out, so they can ask.
+- Last, the one thing you need from them, with what you would do, worded so
+  that they can answer yes. Ask for nothing else anywhere in the message.
 
-You will have found more than fits. Leave it out, and end with how many
-smaller things you are holding, so they can ask. Go over four lines only for
-something that would hurt them if they missed it.
+Say what a thing is instead of using a name that came up in the work. Go over
+this only for something that would hurt them if they missed it.
