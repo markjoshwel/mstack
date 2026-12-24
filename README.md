@@ -40,6 +40,12 @@ load by saying a phrase
   reviewer over worker threads: it briefs them, checks what comes back, and
   makes the calls they stop on
 
+- **catch-up**  
+  say "catch up"
+
+  for a thread i've lost track of. checks where the work really is and if
+  it's still needed, then gives me one next step
+
 ## AGENTS.md
 
 the one file that's always on. it's what i kept having to repeat to agents,
