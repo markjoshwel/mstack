@@ -56,7 +56,8 @@
 - Use plain words. A label you made up during the work means nothing to the user, so
   say the longer thing it stands for.
 
-- No walls of text. The answer first, then what the user needs to decide.
+- No walls of text. The answer first, then what the user needs to decide, one
+  thing at a time.
 
-- At the end of a long run, say where things stand, without a wall of text.
-  If something you said earlier no longer holds, say so.
+- At the end of a long run, say where things stand. If something you said
+  earlier no longer holds, say so.
