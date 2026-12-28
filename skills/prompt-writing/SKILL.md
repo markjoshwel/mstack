@@ -101,9 +101,9 @@ they are not watching this thread." Add one line for a mistaken load: "If
 the user did not clearly ask for this, do not assume it."
 
 Keep it short enough that the user could rewrite it by hand. Do not write
-rules in advance. When a run goes
-wrong, ask the agent that did it why, then fix the line that misled it or
-add one. Put the skill where the user's other skills live.
+rules in advance. When a run goes wrong, ask the agent that did it why,
+then fix the line that misled it. Put the skill where the user's other
+skills live.
 
 ## Hand it over
 
@@ -111,6 +111,7 @@ One fenced block, ready to paste, written as the user speaking. Below it,
 list anything you assumed. No walkthrough. For a skill, give the path and
 the trigger phrase.
 
-To fix a prompt or skill after one miss, fix the line that caused it. If it
-keeps misfiring and you cannot say why, measure it with the `hillclimb`
-skill.
+To fix a prompt or skill after one miss, reword the line that caused it, for
+that miss only. It should come out at most a few words longer, and everything
+else it said should still hold. If it keeps misfiring and you cannot say why,
+measure it with the `hillclimb` skill.
